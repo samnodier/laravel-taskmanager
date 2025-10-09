@@ -65,24 +65,3 @@ This is simple application where a user can view, create, edit, arrange, and del
 13. Serve your application<br>
     `$ php artisan serve`
 
-## How to Deploy
-
-I am going to demonstrate how to deploy this project to cPanel. There are different pages on the web demostrating how to diploy to GitHub, Netlify, Firebase, and more. Following them would still help with deployin the app.
-
-1. Go the cPanel and select PHP version you want.
-2. Connect to the server, I like going to the terminal inside cPanel.
-3. Navigate to _public_html_ directory and create a folder named _composer_
-4. Install Composer (cPanels don't come with it)
-5. Upload the site to the cPanel, you can clone it from GitHub.
-6. Go to the project directory and run composer install
-7. Configure and migrate your database
-8. Configure webserver in cPanel in `public_html/.htaccess`.
-9. You should have you site uploaded successfully.
-
-## References
-
--   Laravel 10.x Documentation https://laravel.com/docs/10.x
-
--   Install Composer in Namecheap and upload your site https://antonioufano.com/articles/deploy-a-laravel-7-app-to-shared-hosting-namecheap-26/
-
-*   Sortable Widget https://antonioufano.com/articles/deploy-a-laravel-7-app-to-shared-hosting-namecheap-26/
